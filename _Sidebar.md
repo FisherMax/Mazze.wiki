@@ -1,1 +1,1 @@
-dfgh
+[Help](https://github.com/FisherMax/Mazze/wiki/Help)
